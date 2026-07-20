@@ -55,8 +55,4 @@ To fix these architectural flaws, a dedicated service module was introduced at `
 
 ---
 
-## Deliverables & Links
 
-- **GitHub Pull Request:** [Insert PR Link Here]
-- **Live Deployment URL:** [Insert Deployment URL Here]
-- **Video Walkthrough Link:** [Insert Google Drive Video Link Here]
